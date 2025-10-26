@@ -1,12 +1,13 @@
 version: "3.9"
 services:
   backend:
-    build: ./backend
+    image: rrohit010704/backend:latest
     container_name: flask-backend
     ports:
       - "5000:5000"
+
   frontend:
-    build: ./frontend
+    image: rrohit010704/frontend:latest
     container_name: node-frontend
     ports:
       - "3000:3000"
